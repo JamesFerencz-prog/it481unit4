@@ -1,0 +1,15 @@
+{
+  "name": "unit4",
+  "version": "1.0.0",
+  "description": "IT-481 Unit 4 Jest Testing Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage --collectCoverageFrom=\"src/**/*.js\""
+  },
+  "keywords": [],
+  "author": "Jim Ferencz",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
